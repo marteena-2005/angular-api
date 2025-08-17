@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Violet Store - Home</title>
+  <style>
+    :root {
+      --violet: #7c3aed;
+      --violet-dark: #5b21b6;
+      --violet-light: #ede9fe;
+      --text: #2e2e2e;
+      --white: #ffffff;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--violet-light);
+      color: var(--text);
+    }
+
+    header {
+      background-color: var(--violet);
+      color: var(--white);
+      padding: 3rem 1rem;
+      text-align: center;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .hero {
+      padding: 3rem 1rem 2rem;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: var(--violet-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+
+    .product-card {
+      background: var(--white);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+      width: 240px;
+      text-align: center;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .product-card h3 {
+      margin: 1rem 0 0.5rem;
+      font-size: 1.2rem;
+      color: var(--violet-dark);
+    }
+
+    .product-card p {
+      margin-bottom: 1rem;
+      font-weight: bold;
+      color: #444;
+    }
+
+    footer {
+      background: var(--violet);
+      color: var(--white);
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 style="color: #7c3aed;">Violet Store</h1>
+    <p>Your destination for modern and elegant products</p>
+  </header>
+
+  <section class="hero">
+    <h2>Explore Our Top Products</h2>
+    <p>Handpicked items loved by our customers</p>
+  </section>
+
+  <section class="products">
+    <div class="product-card">
+      
+      <h3>Elegant Mug</h3>
+      <p>$14.99</p>
+    </div>
+
+    <div class="product-card">
+      
+      <h3>Soft Hoodie</h3>
+      <p>$29.99</p>
+    </div>
+
+    <div class="product-card">
+      
+      <h3>Notebook Set</h3>
+      <p>$9.99</p>
+    </div>
+
+    <div class="product-card">
+      
+      <h3>Minimal Watch</h3>
+      <p>$59.99</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Violet Store. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
+

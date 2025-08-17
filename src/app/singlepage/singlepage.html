@@ -1,0 +1,15 @@
+<!--{{product.title}}
+<img src="{{product.thumbnail}}" alt="">-->
+<div style="max-width: 600px; margin: 40px auto; padding: 20px; border: 1px solid #ddd; border-radius: 8px; font-family: sans-serif;">
+  <h2 style="margin-bottom: 10px;">{{ product.title }}</h2>
+
+  <img src="{{product.images}}" alt="{{ product.title }}" style="width: 100%; height: auto; border-radius: 6px; margin-bottom: 15px;" />
+
+  <p style="font-size: 16px; color: #555;">{{ product.description }}</p>
+
+  <p style="font-size: 18px; font-weight: bold; color: #333;">Price: ${{ product.price }}</p>
+
+  <button style="padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;">
+    Buy Now
+  </button>
+</div>
